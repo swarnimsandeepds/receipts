@@ -11,9 +11,10 @@ The backend is plain Python (standard library HTTP server) and uses the Moss Pyt
 ```bash
 pip install -r python/requirements.txt
 python python/app.py
-```
+---- https://receipts-sznj.onrender.com/
 
 Open http://localhost:8000 and click **Load demo**. Put `MOSS_PROJECT_ID` and `MOSS_PROJECT_KEY` in `.env.local` (project root) or export them, and Moss runs live. Everything else falls back to mock data.
+render - 
 
 | File | What it does |
 |---|---|
